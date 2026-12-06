@@ -33,7 +33,7 @@ La relación siempre sigue el mismo camino: el consumidor pide, el contrato defi
 
 ![Diagrama conceptual de la arquitectura](img/Diagrama_conceptual_de_la_arquitectura.png)
 
-Diagrama conceptual de la arquitectura del Parchís (estilo SOA). Fuente: modelo StarUML `Proyecto_Parchis_Equipo4.mdj`, diagrama "Diagrama conceptual de la arquitectura".
+Diagrama conceptual de la arquitectura del Parchís (estilo SOA). Fuente: modelo StarUML `Proyecto_Parchis_Equipo4.mdj`, paquete "Vista Lógica / Arquitectura conceptual (SOA)", diagrama "Diagrama conceptual de la arquitectura".
 
 ### Cómo leer el diagrama
 
