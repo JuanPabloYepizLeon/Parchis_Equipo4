@@ -1,4 +1,4 @@
-# Propuesta de modelo conceptual de la arquitectura
+# Vista lógica: diagrama conceptual de la arquitectura
 
 **Proyecto:** Parchís en red para 2 a 4 jugadores
 **Equipo:** Equipo 4
