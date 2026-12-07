@@ -68,7 +68,7 @@ Diagrama conceptual de la arquitectura del Parchís (estilo SOA). Fuente: modelo
 | Petición | Jugador → Servidor | Pide una acción de un servicio (servicio + acción + datos). |
 | Respuesta | Servidor → jugador que preguntó | Devuelve el resultado (OK) o un error. |
 | Evento | Servidor → todos los jugadores | Avisa que la partida cambió y lleva la copia completa de la partida. |
-| Latido | Periódico, en ambos sentidos | Permite detectar que una conexión se cayó. |
+| Latido | Servidor → todos los jugadores, cada 5 segundos | Mantiene viva la conexión. Si un jugador pasa 15 segundos sin recibir nada, da la conexión por caída. |
 
 ### 4.3 Servidor (proveedor)
 
@@ -91,6 +91,8 @@ Los números del diagrama describen una interacción típica, por ejemplo cuando
 - **2. Entrega.** El enrutador de servicios recibe la petición y la entrega al servicio indicado (en este caso, Turno). El servicio usa la lógica del juego, que aplica las reglas.
 - **3. Responde.** El servidor envía una **respuesta** solo al jugador que hizo la petición: OK o el motivo del error.
 - **4. Avisa a todos.** Como la partida cambió, la lógica del juego notifica al publicador, y este envía un **evento** a todos los jugadores. Cada aplicación reemplaza su réplica y redibuja su tablero sin tener que preguntar.
+
+Aparte de esta interacción, el servidor envía un **latido** a todos los jugadores cada 5 segundos («cada 5 s»). El gestor de sesión de cada aplicación lo usa para saber que la conexión sigue viva y, si deja de llegar, detecta la caída e inicia la recuperación de la partida («detecta caída»).
 
 Las tres partes (aplicación, canal y servidor) usan el mismo **contrato de servicios**, por eso pueden entenderse sin conocerse por dentro.
 
