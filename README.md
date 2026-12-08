@@ -15,7 +15,7 @@ Se usa una **arquitectura orientada a servicios**:
 
 | Entregable | Ubicación |
 |---|---|
-| Documento 4+1 (PDF) | [docs/Entregables/Parchis_Equipo4_Arquitectura_4+1.pdf](docs/Entregables/Parchis_Equipo4_Arquitectura_4+1.pdf) |
+| Documento 4+1 (PDF) | [docs/Entregables/Documento_4mas1/Parchis_Equipo4_Arquitectura_4+1.pdf](docs/Entregables/Documento_4mas1/Parchis_Equipo4_Arquitectura_4+1.pdf) |
 | Modelo StarUML | [docs/Entregables/StarUML/Proyecto_Parchis_Equipo4.mdj](docs/Entregables/StarUML/Proyecto_Parchis_Equipo4.mdj) |
 | Diagrama conceptual | [docs/Entregables/Diagrama_Conceptual](docs/Entregables/Diagrama_Conceptual/Diagrama_Conceptual_Arquitectura.md) |
 | Diagrama de despliegue | [docs/Entregables/Diagrama_Despliegue](docs/Entregables/Diagrama_Despliegue/Diagrama_Despliegue.md) |
@@ -24,7 +24,7 @@ Se usa una **arquitectura orientada a servicios**:
 | Diagramas de clases | [docs/Entregables/Diagrama_Clases_Componentes](docs/Entregables/Diagrama_Clases_Componentes/Diagrama_Clases_Componentes.md) |
 | Secuencia: dato de un jugador a los demás | [docs/Entregables/Diagrama_Secuencia_Comunicacion](docs/Entregables/Diagrama_Secuencia_Comunicacion/Diagrama_Secuencia_Comunicacion.md) |
 | Secuencias por componente | [docs/Entregables/Diagrama_Secuencia_Componentes](docs/Entregables/Diagrama_Secuencia_Componentes/Diagrama_Secuencia_Componentes.md) |
-| Video demostrativo | *Pendiente: agregar la liga* |
+| Video demostrativo | [Carpeta del video en Google Drive](https://drive.google.com/drive/folders/1lfjuRzIlAiudlmEY6KaqtUj1FxV-0iZ0?usp=sharing) |
 
 ## Requisitos
 
